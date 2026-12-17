@@ -1,6 +1,6 @@
-balance_so_far: 40005.01999999958
+balance_so_far: 40162.91999999958
 balances_by_account_labels:
-  Konto stowarzyszenia: 40005.02000000001
+  Konto stowarzyszenia: 40162.920000000006
 by_period:
   Bilans:
     monthly:
@@ -139,7 +139,7 @@ by_period:
       2026-11:
         Suma: -1374.3800000000028
       2026-12:
-        Suma: 1853.9999999999482
+        Suma: 2011.8999999999478
     quarterly:
       2021Q2:
         Suma: 2660.8799999999997
@@ -186,7 +186,7 @@ by_period:
       2026Q3:
         Suma: -630.1500000001379
       2026Q4:
-        Suma: 2854.9799999999414
+        Suma: 3012.879999999941
     yearly:
       '2021':
         Suma: 6407.410000000002
@@ -199,7 +199,7 @@ by_period:
       '2025':
         Suma: 17225.690000000053
       '2026':
-        Suma: 5231.4499999995605
+        Suma: 5389.349999999569
   Przychody:
     monthly:
       2021-05:
@@ -337,7 +337,7 @@ by_period:
       2026-11:
         Suma: 3928.09
       2026-12:
-        Suma: 6257.9
+        Suma: 6457.9
     quarterly:
       2021Q2:
         Suma: 3738.0299999999997
@@ -384,7 +384,7 @@ by_period:
       2026Q3:
         Suma: 11080.0
       2026Q4:
-        Suma: 17916.91
+        Suma: 18116.91
     yearly:
       '2021':
         Suma: 17022.02
@@ -397,7 +397,7 @@ by_period:
       '2025':
         Suma: 67298.84
       '2026':
-        Suma: 73468.82
+        Suma: 73668.82
   Saldo:
     monthly:
       2021-05:
@@ -535,7 +535,7 @@ by_period:
       2026-11:
         Suma: 38151.01999999963
       2026-12:
-        Suma: 40005.01999999958
+        Suma: 40162.91999999958
     quarterly:
       2021Q2:
         Suma: 2660.8799999999997
@@ -582,7 +582,7 @@ by_period:
       2026Q3:
         Suma: 37150.039999999644
       2026Q4:
-        Suma: 40005.01999999958
+        Suma: 40162.91999999958
     yearly:
       '2021':
         Suma: 6407.410000000002
@@ -595,7 +595,7 @@ by_period:
       '2025':
         Suma: 34773.56999999999
       '2026':
-        Suma: 40005.01999999955
+        Suma: 40162.91999999956
   Wydatki:
     monthly:
       2021-05:
@@ -990,7 +990,7 @@ by_period:
         Czynsz: 1603.01
         Internet: 100.86
         "Podatek od nieruchomo\u015Bci": 122.0
-        "Pozosta\u0142e": 2578.0300000000516
+        "Pozosta\u0142e": 2620.1300000000515
     quarterly:
       2021Q2:
         Czynsz: 800.0
@@ -1134,7 +1134,7 @@ by_period:
         Czynsz: 4150.749999999999
         Internet: 302.58
         "Podatek od nieruchomo\u015Bci": 386.0
-        "Pozosta\u0142e": 10008.58000000006
+        "Pozosta\u0142e": 10050.68000000006
         "Rozliczenia z HSWAW, g\u0142\xF3wnie hosting": 214.02
     yearly:
       '2021':
@@ -1176,9 +1176,9 @@ by_period:
         Internet: 1210.32
         "Media (g\u0142\xF3wnie pr\u0105d) i inne rozliczenia w zw. z lokalem": 9604.56
         "Podatek od nieruchomo\u015Bci": 1720.0
-        "Pozosta\u0142e": 38827.24000000045
+        "Pozosta\u0142e": 38869.34000000045
         "Rozliczenia z HSWAW, g\u0142\xF3wnie hosting": 1177.1100000000001
-dues_last_updated: 15-12-2026
+dues_last_updated: 16-12-2026
 dues_num_subscribers: 35
-dues_total_lastmonth: 8010.99
+dues_total_lastmonth: 8110.99
 extra_monthly_reservations: 9800
