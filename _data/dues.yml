@@ -1,6 +1,6 @@
-balance_so_far: 40443.3699999996
+balance_so_far: 40293.3699999996
 balances_by_account_labels:
-  Konto stowarzyszenia: 40443.37000000001
+  Konto stowarzyszenia: 40293.37000000002
 by_period:
   Bilans:
     monthly:
@@ -139,7 +139,7 @@ by_period:
       2026-11:
         Suma: -1374.3800000000028
       2026-12:
-        Suma: 2292.349999999962
+        Suma: 2142.349999999962
     quarterly:
       2021Q2:
         Suma: 2660.8799999999997
@@ -186,7 +186,7 @@ by_period:
       2026Q3:
         Suma: -630.1500000001379
       2026Q4:
-        Suma: 3293.3299999999545
+        Suma: 3143.3299999999545
     yearly:
       '2021':
         Suma: 6407.410000000002
@@ -199,7 +199,7 @@ by_period:
       '2025':
         Suma: 17225.690000000053
       '2026':
-        Suma: 5669.799999999581
+        Suma: 5519.799999999581
   Przychody:
     monthly:
       2021-05:
@@ -535,7 +535,7 @@ by_period:
       2026-11:
         Suma: 38151.01999999963
       2026-12:
-        Suma: 40443.369999999595
+        Suma: 40293.369999999595
     quarterly:
       2021Q2:
         Suma: 2660.8799999999997
@@ -582,7 +582,7 @@ by_period:
       2026Q3:
         Suma: 37150.039999999644
       2026Q4:
-        Suma: 40443.3699999996
+        Suma: 40293.3699999996
     yearly:
       '2021':
         Suma: 6407.410000000002
@@ -595,7 +595,7 @@ by_period:
       '2025':
         Suma: 34773.56999999999
       '2026':
-        Suma: 40443.36999999957
+        Suma: 40293.36999999957
   Wydatki:
     monthly:
       2021-05:
@@ -990,7 +990,7 @@ by_period:
         Czynsz: 1603.01
         Internet: 100.86
         "Podatek od nieruchomo\u015Bci": 122.0
-        "Pozosta\u0142e": 2932.670000000038
+        "Pozosta\u0142e": 3082.670000000038
         "Rozliczenia z HSWAW, g\u0142\xF3wnie hosting": 107.01
     quarterly:
       2021Q2:
@@ -1135,7 +1135,7 @@ by_period:
         Czynsz: 4150.749999999999
         Internet: 302.58
         "Podatek od nieruchomo\u015Bci": 386.0
-        "Pozosta\u0142e": 10363.220000000047
+        "Pozosta\u0142e": 10513.220000000047
         "Rozliczenia z HSWAW, g\u0142\xF3wnie hosting": 321.03000000000003
     yearly:
       '2021':
@@ -1177,9 +1177,9 @@ by_period:
         Internet: 1210.32
         "Media (g\u0142\xF3wnie pr\u0105d) i inne rozliczenia w zw. z lokalem": 9604.56
         "Podatek od nieruchomo\u015Bci": 1720.0
-        "Pozosta\u0142e": 39181.880000000434
+        "Pozosta\u0142e": 39331.880000000434
         "Rozliczenia z HSWAW, g\u0142\xF3wnie hosting": 1284.1200000000001
-dues_last_updated: 29-12-2026
+dues_last_updated: 30-12-2026
 dues_num_subscribers: 35
 dues_total_lastmonth: 7257.9
 extra_monthly_reservations: 10000
