@@ -1,6 +1,6 @@
-balance_so_far: 40293.3699999996
+balance_so_far: 40443.3699999996
 balances_by_account_labels:
-  Konto stowarzyszenia: 40293.37000000002
+  Konto stowarzyszenia: 40443.37000000002
 by_period:
   Bilans:
     monthly:
@@ -140,6 +140,8 @@ by_period:
         Suma: -1374.3800000000028
       2026-12:
         Suma: 2142.349999999962
+      2027-01:
+        Suma: 150.0
     quarterly:
       2021Q2:
         Suma: 2660.8799999999997
@@ -187,6 +189,8 @@ by_period:
         Suma: -630.1500000001379
       2026Q4:
         Suma: 3143.3299999999545
+      2027Q1:
+        Suma: 150.0
     yearly:
       '2021':
         Suma: 6407.410000000002
@@ -200,6 +204,8 @@ by_period:
         Suma: 17225.690000000053
       '2026':
         Suma: 5519.799999999581
+      '2027':
+        Suma: 150.0
   Przychody:
     monthly:
       2021-05:
@@ -338,6 +344,8 @@ by_period:
         Suma: 3928.09
       2026-12:
         Suma: 7157.9
+      2027-01:
+        Suma: 150.0
     quarterly:
       2021Q2:
         Suma: 3738.0299999999997
@@ -385,6 +393,8 @@ by_period:
         Suma: 11080.0
       2026Q4:
         Suma: 18816.91
+      2027Q1:
+        Suma: 150.0
     yearly:
       '2021':
         Suma: 17022.02
@@ -398,6 +408,8 @@ by_period:
         Suma: 67298.84
       '2026':
         Suma: 74368.82
+      '2027':
+        Suma: 150.0
   Saldo:
     monthly:
       2021-05:
@@ -536,6 +548,8 @@ by_period:
         Suma: 38151.01999999963
       2026-12:
         Suma: 40293.369999999595
+      2027-01:
+        Suma: 40443.369999999595
     quarterly:
       2021Q2:
         Suma: 2660.8799999999997
@@ -583,6 +597,8 @@ by_period:
         Suma: 37150.039999999644
       2026Q4:
         Suma: 40293.3699999996
+      2027Q1:
+        Suma: 40443.3699999996
     yearly:
       '2021':
         Suma: 6407.410000000002
@@ -596,6 +612,8 @@ by_period:
         Suma: 34773.56999999999
       '2026':
         Suma: 40293.36999999957
+      '2027':
+        Suma: 40443.36999999957
   Wydatki:
     monthly:
       2021-05:
@@ -1179,7 +1197,7 @@ by_period:
         "Podatek od nieruchomo\u015Bci": 1720.0
         "Pozosta\u0142e": 39331.880000000434
         "Rozliczenia z HSWAW, g\u0142\xF3wnie hosting": 1284.1200000000001
-dues_last_updated: 30-12-2026
-dues_num_subscribers: 30
-dues_total_lastmonth: 2651.0
+dues_last_updated: 01-01-2027
+dues_num_subscribers: 32
+dues_total_lastmonth: 2801.0
 extra_monthly_reservations: 10000
